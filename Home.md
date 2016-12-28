@@ -1,4 +1,7 @@
-Welcome to the alpine-php-wordpress wiki!
+Eventually we want to add a cache using Redis to the Nginx Proxy server.
+
+https://easyengine.io/wordpress-nginx/tutorials/single-site/redis_cache-with-conditional-purging/
+
 <code>
 server {
     server_name example.com www.example.com;
