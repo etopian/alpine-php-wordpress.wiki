@@ -3,7 +3,7 @@ Eventually we want to add a cache using Redis to the Nginx Proxy server.
 
 
 <code>
-#https://easyengine.io/wordpress-nginx/tutorials/single-site/redis_cache-with-conditional-purging/
+
 server {
     server_name example.com www.example.com;
 
